@@ -2,6 +2,14 @@
 
 All notable public changes to this resource are documented here.
 
+## 2.5.0 — 2026-12-04
+
+- Added 87 source-reviewed systems and benchmarks: 42 from five discovery lanes and 45 November held leads whose conditions are now met. Every admission passed a separate review agent instructed to refute it. Eight additions demonstrate an A5 physical loop.
+- Re-reviewed all 310 November held leads and the 13 new or changed flags from a GitHub licence check. HERA, NNStar and LabClaw move to open-source after gaining MIT licences; AfS moves to source-available because its licence file was removed; AI-HOPE moves to paper-only because its repository no longer exists; ClimateAgent moves to open-source after its official Apache-2.0 repository was found.
+- Removed 11 GitHub licence-API links that were cited as evidence of a missing licence; they return 404 by design and broke the weekly link check. Each record still cites the repository itself. 20 records corrected in total; corrected records keep their earlier verification dates.
+- Recorded method, coverage limits, 407 holds and 132 scope rejections in `evidence/DISCOVERY_AUDIT_2026-12-04.md` and `evidence/refresh-2026-12-04/`.
+- Set the immutable release reference after owner review and publication authorization.
+
 ## 2.4.0 — 2026-11-06
 
 - Added 68 source-reviewed systems and benchmarks: 42 from five discovery lanes and 26 October held leads whose conditions are now met. Every admission passed a separate review agent instructed to refute it. Four additions demonstrate an A5 physical loop (Auctopus, HERA, QUANTA, Qiushi Engine).
