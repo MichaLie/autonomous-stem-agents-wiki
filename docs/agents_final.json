@@ -21763,17 +21763,17 @@
     "sources": [
       "https://arxiv.org/abs/2609.32918",
       "https://arxiv.org/html/2609.32918",
-      "https://github.com/ryanlopezzzz/vlm_active_perception",
-      "https://api.github.com/repos/ryanlopezzzz/vlm_active_perception/license"
+      "https://github.com/ryanlopezzzz/vlm_active_perception"
     ],
     "access_evidence": {
       "software_license": "None: no licence file in the repository tree, GitHub licence API 404, no licence field in pyproject.toml (checked 2026-12-04). The arXiv paper itself is CC BY 4.0.",
       "commercial_use": false,
-      "source_url": "https://api.github.com/repos/ryanlopezzzz/vlm_active_perception/license"
+      "source_url": "https://github.com/ryanlopezzzz/vlm_active_perception"
     },
     "id": "asa-vision-language-agents-for-optics-laboratories",
     "date_added": "2026-12-04",
-    "verified": "2026-12-04"
+    "verified": "2026-12-04",
+    "date_modified": "2026-12-05"
   },
   {
     "name": "Agent-authored deposition recipes (APS Control Community)",
@@ -21866,17 +21866,17 @@
       "https://arxiv.org/abs/2609.04015",
       "https://arxiv.org/pdf/2609.04015",
       "https://github.com/Slautin/SPM_agent_simple",
-      "https://doi.org/10.5281/zenodo.22136469",
-      "https://api.github.com/repos/Slautin/SPM_agent_simple/license"
+      "https://doi.org/10.5281/zenodo.22136469"
     ],
     "access_evidence": {
       "software_license": "None for the code: no licence file in the repository tree, GitHub licence API 404, no licence statement in README or pyproject.toml (checked 2026-12-04). The paper-linked Zenodo deposit (10.5281/zenodo.22136469, v1, 2026-08-28) is CC BY 4.0, a content licence that does not cover the GitHub code.",
       "commercial_use": false,
-      "source_url": "https://api.github.com/repos/Slautin/SPM_agent_simple/license"
+      "source_url": "https://github.com/Slautin/SPM_agent_simple"
     },
     "id": "asa-hierarchical-agentic-spm-automation",
     "date_added": "2026-12-04",
-    "verified": "2026-12-04"
+    "verified": "2026-12-04",
+    "date_modified": "2026-12-05"
   },
   {
     "name": "OceanMind",
@@ -21911,18 +21911,18 @@
       "https://arxiv.org/abs/2610.03780",
       "https://arxiv.org/html/2610.03780",
       "https://github.com/YangLabHKUST/OceanMind",
-      "https://api.github.com/repos/YangLabHKUST/OceanMind/license",
       "https://doi.org/10.5281/zenodo.21189249",
       "http://oceanmind.wavyocean.hkust.edu.hk/"
     ],
     "access_evidence": {
       "software_license": "None for the code: README states 'This repository does not currently include a license.'; GitHub licence API 404; no licence file in the tree (checked 2026-12-04). The paper-linked Zenodo record 'Benchmarking for OceanMind' (10.5281/zenodo.21189249, v1, 2026-07-03) is CC BY 4.0 and covers the benchmark only.",
       "commercial_use": false,
-      "source_url": "https://api.github.com/repos/YangLabHKUST/OceanMind/license"
+      "source_url": "https://github.com/YangLabHKUST/OceanMind"
     },
     "id": "asa-oceanmind",
     "date_added": "2026-12-04",
-    "verified": "2026-12-04"
+    "verified": "2026-12-04",
+    "date_modified": "2026-12-05"
   },
   {
     "name": "AutoPDEBench",
