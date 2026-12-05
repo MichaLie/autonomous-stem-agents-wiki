@@ -1,0 +1,30 @@
+{
+ "checked": "2026-12-05",
+ "note": "Re-check of every URL the full link audit could not reach (network errors); restricted pages (bot blocks) were not re-checked and are not counted as verified.",
+ "results": [
+  {
+   "url": "https://icloudbiofoundry.illinois.edu",
+   "audit_outcome": "network_error",
+   "recheck_http_status": 0,
+   "final_url": "https://icloudbiofoundry.illinois.edu/",
+   "method": "curl -L, 45 s timeout, browser user agent",
+   "checked": "2026-12-05"
+  },
+  {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13345910/fullTextXML",
+   "audit_outcome": "network_error",
+   "recheck_http_status": 200,
+   "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13345910/fullTextXML",
+   "method": "curl -L, 45 s timeout, browser user agent",
+   "checked": "2026-12-05"
+  },
+  {
+   "url": "https://www.medrxiv.org/content/10.64898/2026.01.09.26343542v1",
+   "audit_outcome": "network_error",
+   "recheck_http_status": 200,
+   "final_url": "https://www.medrxiv.org/content/10.64898/2026.01.09.26343542v1",
+   "method": "curl -L, 45 s timeout, browser user agent",
+   "checked": "2026-12-05"
+  }
+ ]
+}
