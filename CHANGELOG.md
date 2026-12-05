@@ -5,6 +5,7 @@ All notable public changes to this resource are documented here.
 ## 2.5.1 — 2026-12-05
 
 - Removed three GitHub licence-API links that 2.5.0 cited as evidence of a missing licence (SPM agent, OceanMind, vision-language agents for optics laboratories). They return 404 by design and failed the weekly link check; each record still cites the repository itself, and the licence statements are unchanged.
+- Set the immutable release reference after owner review and publication authorization.
 
 ## 2.5.0 — 2026-12-04
 
