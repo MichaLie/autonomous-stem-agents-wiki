@@ -25,6 +25,17 @@ Autonomy is described from **A1 assistant** through **A5 physical-laboratory sci
 - [JSON Schema](https://michalie.github.io/autonomous-stem-agents-wiki/schema.json)
 - [JSON-LD metadata](https://michalie.github.io/autonomous-stem-agents-wiki/metadata.jsonld)
 - [Human-readable Markdown](https://michalie.github.io/autonomous-stem-agents-wiki/autonomous_stem_agents_wiki.md)
+- [Deprecated ID tombstones](https://michalie.github.io/autonomous-stem-agents-wiki/deprecated_ids.json)
+- [AI reading guide (`llms.txt`)](https://michalie.github.io/autonomous-stem-agents-wiki/llms.txt)
+
+## Querying this catalog (for AI assistants and scripts)
+
+See [`llms.txt`](llms.txt) for the full plain-text reading guide. Key rules when answering questions from this repository:
+
+- **Parse [`agents_final.json`](agents_final.json) directly** (Python or `jq`). The file exceeds 1 MB, so GitHub's REST Contents API omits inline bodies and web-fetch tools often truncate mid-file.
+- **Match across `id` (`asa-*`), `name`, and `aliases`**, and check [`deprecated_ids.json`](deprecated_ids.json) if an older `asa-*` ID is missing (each tombstone has `id`, `removed`, `reason`, and nullable `replacement_id`).
+- **Controlled vocabularies:** `category` (`crossdomain`, `biology`, `chemistry`, `physics`, `benchmark`), `autonomy` (`A1` assistant through `A5` real physical/laboratory loop, ranges like `A3-A4`, or `B` for benchmarks/harnesses — simulation/HPC closure is not `A5`), and `access` (`open-source`, `source-available`, `open-data`, `platform`, `lab-gated`, `paper-only`, `list`). `open-source` requires a confirmed software licence.
+- **Quote `verified` (plus `date_modified` if newer), `access` (plus `access_evidence` when present), and flag `paper-only` entries explicitly.** Check [`evidence/link_audit.tsv`](evidence/link_audit.tsv) or open [`link-check` issues](https://github.com/MichaLie/autonomous-stem-agents-wiki/issues?q=is%3Aissue+is%3Aopen+label%3Alink-check) before confirming live availability: a broken repository found since `verified` may appear there before the record itself is edited.
 
 ## Contribute
 

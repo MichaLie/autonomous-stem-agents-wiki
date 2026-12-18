@@ -50,6 +50,7 @@ OUTPUTS = {
         "docs/schema.json",
         "docs/metadata.jsonld",
         "docs/autonomous_stem_agents_wiki.md",
+        "docs/llms.txt",
         "docs/robots.txt",
         "docs/sitemap.xml",
         "docs/deprecated_ids.json",
