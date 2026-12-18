@@ -2,6 +2,10 @@
 
 All notable public changes to this resource are documented here.
 
+## Unreleased
+
+- Added plain-text AI reading guide (`llms.txt`, synced to `docs/llms.txt` by `build.py` and linked from `README.md`, `docs/index.html`, and `docs/sitemap.xml`), a querying section in `README.md` (plus `source-available` in `## Taxonomy`), and read-only query signposts in `AGENTS.md`, `CLAUDE.md`, and `MAINTENANCE.md`. No catalog records, labels, or verification dates changed.
+
 ## 2.5.2 — 2026-12-18
 
 - OPERA: the GitHub link now points to the repository named in version 2 of the paper (14 December 2026), `AGI-2030/OPERA-v1`, which carries an MIT licence. The earlier repository returns 404; its Zenodo archive is unchanged. The record's notes still describe version 1 of the paper and are due for re-verification.

@@ -17,7 +17,7 @@ The displayed catalog is generated deterministically from [`agents_final.json`](
 
 ## Taxonomy
 
-Autonomy is described from **A1 assistant** through **A5 physical-laboratory scientist**, with **B** reserved for benchmarks and harnesses. Access is distinguished as open-source, open-data, platform/API, lab-gated, paper-only, or list resource. These labels support comparison; they are not claims of scientific validity or operational approval.
+Autonomy is described from **A1 assistant** through **A5 physical-laboratory scientist**, with **B** reserved for benchmarks and harnesses. Access is distinguished as open-source, source-available, open-data, platform/API, lab-gated, paper-only, or list resource. These labels support comparison; they are not claims of scientific validity or operational approval.
 
 ## Machine-readable access
 
@@ -25,6 +25,17 @@ Autonomy is described from **A1 assistant** through **A5 physical-laboratory sci
 - [JSON Schema](https://michalie.github.io/autonomous-stem-agents-wiki/schema.json)
 - [JSON-LD metadata](https://michalie.github.io/autonomous-stem-agents-wiki/metadata.jsonld)
 - [Human-readable Markdown](https://michalie.github.io/autonomous-stem-agents-wiki/autonomous_stem_agents_wiki.md)
+- [Deprecated ID tombstones](https://michalie.github.io/autonomous-stem-agents-wiki/deprecated_ids.json)
+- [AI reading guide (`llms.txt`)](https://michalie.github.io/autonomous-stem-agents-wiki/llms.txt)
+
+## Querying this catalog (for AI assistants and scripts)
+
+See [`llms.txt`](llms.txt) for the full plain-text reading guide. Key rules when answering questions from this repository:
+
+- **Parse [`agents_final.json`](agents_final.json) directly** (Python or `jq`) in a local checkout or shell. The JSON exceeds GitHub's 1 MB REST Contents API inline limit and some web-fetch tools truncate large files after an initial slice; fetch-only assistants must read on in slices or state that they saw only part of the catalog, and must never report a system as absent after a partial read.
+- **Match case-insensitively across `id` (`asa-*`), `name`, and `aliases` (when present)**, and check [`deprecated_ids.json`](deprecated_ids.json) if an older `asa-*` ID is missing (each tombstone has `id`, `removed`, `reason`, and nullable `replacement_id`).
+- **Controlled vocabularies:** `category` (`crossdomain`, `biology`, `chemistry`, `physics`, `benchmark`), `autonomy` (`A1` assistant through `A5` real physical/laboratory loop, ranges such as `A3-A4`, or `B` for benchmarks, harnesses, and curated `list` resources — simulation/HPC closure is not `A5`), and `access` (`open-source`, `source-available`, `open-data`, `platform`, `lab-gated`, `paper-only`, `list`). `open-source` requires a confirmed software licence; optional `access_evidence` is populated on a subset of records and its absence does not mean a licence is unverified.
+- **Report `name`, `id`, `verified` (plus `date_modified` when present and newer), `access` (plus `access_evidence` when present), and flag `paper-only` entries explicitly.** Check [`evidence/link_audit.tsv`](evidence/link_audit.tsv) (snapshot from the last release) and open [`link-check` issues](https://github.com/MichaLie/autonomous-stem-agents-wiki/issues?q=is%3Aissue+is%3Aopen+label%3Alink-check) (when present after a scheduled run) before confirming live availability: a broken repository found since `verified` may appear there before the record itself is edited, and finding no open issue does not prove every URL is live.
 
 ## Contribute
 

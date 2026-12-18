@@ -269,7 +269,7 @@ __EVIDENCE_STATEMENT__ Access tags are best-effort — <b>verify before relying 
 </main>
 <footer><b>__TOTAL__</b> systems &amp; benchmarks across __NCATS__ domains. Autonomy scale: A1 assistant · A2 tool agent · A3 workflow agent · A4 in-silico autonomous scientist · A5 lab/physical autonomous scientist · B benchmark/harness.
 A discovery index — verify each system's paper, repo, and access before relying on it.
-<div class="legend"><span><b>Machine-readable:</b> <a href="agents_final.json">JSON catalog</a> · <a href="metadata.jsonld">JSON-LD metadata</a> · <a href="schema.json">JSON Schema</a> · <a href="https://github.com/MichaLie/autonomous-stem-agents-wiki">source and provenance</a></span></div>
+<div class="legend"><span><b>Machine-readable:</b> <a href="agents_final.json">JSON catalog</a> · <a href="metadata.jsonld">JSON-LD metadata</a> · <a href="schema.json">JSON Schema</a> · <a href="llms.txt">AI reading guide</a> · <a href="https://github.com/MichaLie/autonomous-stem-agents-wiki">source and provenance</a></span></div>
 <div class="legend"><span>Catalog content: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. External resources and logos retain their own terms; affiliation and dedication do not imply endorsement.</span></div>
 <div class="legend">
 <span><span class="badge b-open">Open source</span> public code</span><span><span class="badge b-data">Open data</span> data/weights</span>
