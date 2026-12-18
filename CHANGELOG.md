@@ -2,6 +2,13 @@
 
 All notable public changes to this resource are documented here.
 
+## 2.5.2 — 2026-12-18
+
+- OPERA: the GitHub link now points to the repository named in version 2 of the paper (14 December 2026), `AGI-2030/OPERA-v1`, which carries an MIT licence. The earlier repository returns 404; its Zenodo archive is unchanged. The record's notes still describe version 1 of the paper and are due for re-verification.
+- Lila Sciences: the Catalyst page now forwards to the home page. It is replaced by the Solutions page, which carries the platform-access statement it was cited for.
+- Science Sandboxes (MPRAbox / CodonBox): the repository returns 404 and no successor was found. The record is unchanged and needs an access decision at the next review.
+- The weekly link check reported these three records. Verification dates are unchanged.
+
 ## 2.5.1 — 2026-12-05
 
 - Removed three GitHub licence-API links that 2.5.0 cited as evidence of a missing licence (SPM agent, OceanMind, vision-language agents for optics laboratories). They return 404 by design and failed the weekly link check; each record still cites the repository itself, and the licence statements are unchanged.

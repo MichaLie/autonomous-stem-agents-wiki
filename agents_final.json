@@ -2981,12 +2981,12 @@
     "autonomy": "A5",
     "notes": "Company founded in Flagship Pioneering's labs in 2023. It builds an AI platform (Lila Iris) and autonomous labs (AI Science Factories) that partners access as a closed commercial service. The A5 label rests on a first-party September 2026 preprint describing an AI-guided, human-supervised closed loop (>90% automation) for acidic oxygen-evolution catalysts: combinatorial sputter synthesis, high-throughput electrochemical screening, machine-learning models, adaptive multi-objective optimization and LLM reasoning evaluated 2,942 catalysts across 53 material systems. Disclosed human steps: operators transferred sample fixtures and started instruments, and scientists reviewed AI-proposed candidates before synthesis, closely in early rounds and later as a safety check. The public GitHub repository reproduces the paper's figures (code MIT, data CC BY 4.0); the platform itself has no public release.",
     "verified": "2026-06-16",
-    "date_modified": "2026-10-10",
+    "date_modified": "2026-12-18",
     "sources": [
       "https://www.flagshippioneering.com/news/press-release/flagship-pioneering-unveils-lila-sciences-to-build-superintelligence-in-science",
       "https://arxiv.org/abs/2609.30133",
       "https://www.lila.ai/news/how-an-ai-run-lab-cracked-open-green-hydrogens-catalyst-problem",
-      "https://www.lila.ai/lila-catalyst",
+      "https://www.lila.ai/solutions",
       "https://github.com/fl97inc/lila_oer_manuscript",
       "https://raw.githubusercontent.com/fl97inc/lila_oer_manuscript/main/LICENSE",
       "https://raw.githubusercontent.com/fl97inc/lila_oer_manuscript/main/data/LICENSE"
@@ -11822,7 +11822,7 @@
     "repo_links": [
       {
         "label": "GitHub",
-        "url": "https://github.com/ningxu1995/OPERA"
+        "url": "https://github.com/AGI-2030/OPERA-v1"
       },
       {
         "label": "Zenodo",
@@ -11838,8 +11838,9 @@
     "sources": [
       "https://arxiv.org/abs/2608.05990",
       "https://doi.org/10.5281/zenodo.21504254",
-      "https://github.com/ningxu1995/OPERA"
-    ]
+      "https://github.com/AGI-2030/OPERA-v1"
+    ],
+    "date_modified": "2026-12-18"
   },
   {
     "id": "asa-clvisc-agent",
