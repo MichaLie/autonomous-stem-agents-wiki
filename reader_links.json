@@ -1,0 +1,172 @@
+{
+  "tasks": [
+    {
+      "label": "Biomedical research agents",
+      "ids": [
+        "asa-biomni",
+        "asa-paperqa2",
+        "asa-txagent"
+      ]
+    },
+    {
+      "label": "Literature-grounded QA",
+      "ids": [
+        "asa-paperqa2",
+        "asa-asta-agents"
+      ]
+    },
+    {
+      "label": "End-to-end ML research",
+      "ids": [
+        "asa-the-ai-scientist",
+        "asa-the-ai-scientist-v2",
+        "asa-agent-laboratory"
+      ]
+    },
+    {
+      "label": "Autonomous discovery platform",
+      "ids": [
+        "asa-kosmos",
+        "asa-google-ai-co-scientist",
+        "asa-robin"
+      ]
+    },
+    {
+      "label": "Single-cell / omics analysis",
+      "ids": [
+        "asa-cellvoyager",
+        "asa-spatialagent",
+        "asa-cellagent"
+      ]
+    },
+    {
+      "label": "Chemistry tool-use agent",
+      "ids": [
+        "asa-chemcrow",
+        "asa-cactus",
+        "asa-chemtoolagent"
+      ]
+    },
+    {
+      "label": "Self-driving chemistry lab",
+      "ids": [
+        "asa-coscientist",
+        "asa-chemist-x",
+        "asa-a-lab-berkeley"
+      ]
+    },
+    {
+      "label": "Materials / DFT automation",
+      "ids": [
+        "asa-atomagents",
+        "asa-vaspilot",
+        "asa-matclaw",
+        "asa-chemgraph"
+      ]
+    },
+    {
+      "label": "Physics / simulation",
+      "ids": [
+        "asa-openfoamgpt",
+        "asa-mechagents",
+        "asa-cmbagent-cmbagent"
+      ]
+    },
+    {
+      "label": "Protein / antibody design",
+      "ids": [
+        "asa-protagents",
+        "asa-the-virtual-lab",
+        "asa-origene"
+      ]
+    },
+    {
+      "label": "Evaluate an agent (benchmark)",
+      "ids": [
+        "asa-scienceagentbench",
+        "asa-astabench",
+        "asa-mle-bench"
+      ]
+    }
+  ],
+  "routes": {
+    "asa-scbench-long": {
+      "label": "What does this benchmark measure?",
+      "url": "https://michalie.github.io/life-science-benchmarks/index.html#item-scbench-long",
+      "shared_source": "https://github.com/latchbio/scbench-long"
+    },
+    "asa-lab-bench": {
+      "label": "What does this benchmark measure?",
+      "url": "https://michalie.github.io/life-science-benchmarks/index.html#item-lab-bench",
+      "shared_source": "https://arxiv.org/abs/2407.10362"
+    },
+    "asa-bixbench": {
+      "label": "What does this benchmark measure?",
+      "url": "https://michalie.github.io/life-science-benchmarks/index.html#item-bixbench",
+      "shared_source": "https://github.com/Future-House/BixBench"
+    },
+    "asa-bixbench3": {
+      "label": "What does this benchmark measure?",
+      "url": "https://michalie.github.io/life-science-benchmarks/index.html#item-bix3",
+      "shared_source": "https://github.com/EdisonScientific/BixBench3"
+    },
+    "asa-scbench": {
+      "label": "What does this benchmark measure?",
+      "url": "https://michalie.github.io/life-science-benchmarks/index.html#item-scbench",
+      "shared_source": "https://github.com/latchbio/scbench"
+    },
+    "asa-bioxarena": {
+      "label": "What does this benchmark measure?",
+      "url": "https://michalie.github.io/life-science-benchmarks/index.html#item-bioxarena",
+      "shared_source": "https://github.com/mbzuai-ai4bio/BioXArena"
+    },
+    "asa-bioxarena-pro": {
+      "label": "What does this benchmark measure?",
+      "url": "https://michalie.github.io/life-science-benchmarks/index.html#item-bioxpro",
+      "shared_source": "https://github.com/mbzuai-ai4bio/BioXArena-Pro"
+    },
+    "asa-omicsbench": {
+      "label": "What does this benchmark measure?",
+      "url": "https://michalie.github.io/life-science-benchmarks/index.html#item-omics-michigan",
+      "shared_source": "https://huggingface.co/datasets/gideonshaked/OmicsBench"
+    },
+    "asa-spatialbench": {
+      "label": "What does this benchmark measure?",
+      "url": "https://michalie.github.io/life-science-benchmarks/index.html#item-spatial",
+      "shared_source": "https://github.com/latchbio/spatialbench"
+    },
+    "asa-terminal-bench-science": {
+      "label": "What does this benchmark measure?",
+      "url": "https://michalie.github.io/life-science-benchmarks/index.html#item-tbs",
+      "shared_source": "https://github.com/harbor-framework/terminal-bench-science"
+    },
+    "asa-the-ai-scientist-v2": {
+      "label": "Risk Atlas · When a report goes beyond the evidence",
+      "url": "https://michalie.github.io/agent-risk-atlas/#D3"
+    }
+  },
+  "alerts": {},
+  "notes": {
+    "asa-opera": {
+      "modified": "2026-12-18",
+      "text": "The repository link was updated for version 2 of the paper. The description still covers version 1 and awaits review."
+    }
+  },
+  "source_notes": {
+    "asa-automat": {
+      "checked": "2026-12-20",
+      "source": "https://huggingface.co/datasets/jhu-clsp/AutoMat",
+      "text": "The dataset link redirects to another hosting account (sheepy928). Check provenance and terms before reuse."
+    },
+    "asa-bolzano": {
+      "checked": "2026-12-20",
+      "source": "https://bolzano.app/",
+      "text": "The web platform returned a server error on 19 and 20 December. The Codeberg link is separate."
+    },
+    "asa-google-ai-co-scientist": {
+      "checked": "2026-12-20",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13345910/fullTextXML",
+      "text": "Europe PMC returned the full text after an earlier timeout and a server error on 19 December. If the service is slow, try the article or preprint link."
+    }
+  }
+}

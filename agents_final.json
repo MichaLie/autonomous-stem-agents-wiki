@@ -13165,25 +13165,26 @@
     ],
     "repo_links": [
       {
-        "label": "GitHub",
-        "url": "https://github.com/asr2210/science-sandbox"
+        "label": "Broad Institute",
+        "url": "https://sandboxes.broadinstitute.org/approach/"
       }
     ],
-    "access": "open-source",
+    "access": "platform",
     "inputs": "Sealed sequence-design or sequence-to-fitness environments and tool budgets",
     "outputs": "Experiment trajectories and oracle-scored scientific exploration outcomes",
     "autonomy": "B",
-    "notes": "MPRAbox uses a pretrained empirical surrogate; CodonBox uses invented biological rules. Both provide computational experimental feedback and neither is a physical wet-lab loop. MIT code; Malinois model weights retain the separate boda2 license. The public repository includes the harnesses and results.",
+    "notes": "The Broad Institute lists both benchmarks on its BroadBox platform. Access requires registration. The original code repository and its licence page returned 404 on 20 December 2026. Both benchmarks provide computational feedback. Neither runs a physical laboratory loop.",
     "verified": "2026-09-11",
     "sources": [
       "https://arxiv.org/abs/2608.30165",
-      "https://github.com/asr2210/science-sandbox",
-      "https://github.com/asr2210/science-sandbox/blob/main/LICENSE"
+      "https://sandboxes.broadinstitute.org/approach/",
+      "https://sandboxes.broadinstitute.org/"
     ],
     "aliases": [
       "MPRAbox",
       "CodonBox"
-    ]
+    ],
+    "date_modified": "2026-12-20"
   },
   {
     "id": "asa-dr-claw",

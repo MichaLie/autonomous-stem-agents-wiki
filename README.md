@@ -6,14 +6,17 @@ A researcher-oriented index of AI systems that act across scientific workflows: 
 
 ![Autonomous Science Agents index](assets/readme-preview.png)
 
-## What the index provides
+## Using the index
 
-- Search and filters across scientific domains, autonomy levels, access routes, and evidence status.
-- Concise descriptions of inputs, outputs, workflow roles, and current availability.
-- Direct links to papers, code, datasets, platforms, and official project pages.
-- Stable record identifiers, provenance, evidence dates, and machine-readable distributions.
+Search for a system by name, alias or stable ID. Try **PaperQA2**. A precise match appears on its own, with a separate option to show other mentions. If a filter excludes the record, the page explains why. **Clear filters** keeps the search. **Reset all** restores the whole index.
 
-The displayed catalog is generated deterministically from [`agents_final.json`](agents_final.json). A **paper-only** label means that no currently runnable public implementation was confirmed during review; researchers should verify availability before relying on it.
+**Browse by task** shows the examples listed for each task. Use **Research systems** to leave out benchmarks, evaluation tools and lists. Expand any record for its full description, evidence date, links, later edits and notes on access. Choose the ID to get a direct link to that record. For example, the fragment `#asa-lab-bench` opens LAB-Bench. Retired IDs show the reason for removal and a replacement when the register names one.
+
+**Can reach A5** includes systems labelled A5 alone and systems whose reported range ends at A5. You can inspect each group separately. A physical feedback loop may depend on particular equipment, a specific configuration and human approvals. Even a paper-only record can qualify. Check whether you can actually access the system.
+
+Access reflects the evidence at review. When a later access alert exists, **Check access** sets the affected records aside. Their original `access` values remain in [the canonical catalogue](agents_final.json). The [reader annotations](reader_links.json) carry dates, affected sources and links to other catalogues. A resource link may lead to data or a project page. **Paper-only** means a runnable public implementation could not be confirmed at review.
+
+For Science Sandboxes, [the access review](evidence/2026-12-20-access-review.md) explains why the catalogue lists a platform and preserves the earlier evidence date.
 
 ## Taxonomy
 
@@ -36,6 +39,7 @@ See [`llms.txt`](llms.txt) for the full plain-text reading guide. Key rules when
 - **Match case-insensitively across `id` (`asa-*`), `name`, and `aliases` (when present)**, and check [`deprecated_ids.json`](deprecated_ids.json) if an older `asa-*` ID is missing (each tombstone has `id`, `removed`, `reason`, and nullable `replacement_id`).
 - **Controlled vocabularies:** `category` (`crossdomain`, `biology`, `chemistry`, `physics`, `benchmark`), `autonomy` (`A1` assistant through `A5` real physical/laboratory loop, ranges such as `A3-A4`, or `B` for benchmarks, harnesses, and curated `list` resources — simulation/HPC closure is not `A5`), and `access` (`open-source`, `source-available`, `open-data`, `platform`, `lab-gated`, `paper-only`, `list`). `open-source` requires a confirmed software licence; optional `access_evidence` is populated on a subset of records and its absence does not mean a licence is unverified.
 - **Report `name`, `id`, `verified` (plus `date_modified` when present and newer), `access` (plus `access_evidence` when present), and flag `paper-only` entries explicitly.** Check [`evidence/link_audit.tsv`](evidence/link_audit.tsv) (snapshot from the last release) and open [`link-check` issues](https://github.com/MichaLie/autonomous-stem-agents-wiki/issues?q=is%3Aissue+is%3Aopen+label%3Alink-check) (when present after a scheduled run) before confirming live availability: a broken repository found since `verified` may appear there before the record itself is edited, and finding no open issue does not prove every URL is live.
+- **Report later alerts separately.** Read [the reader annotations](reader_links.json) for access alerts, source checks and editorial notes before describing current availability. Match by ID and report the original access field and its evidence date.
 
 ## Contribute
 

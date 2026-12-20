@@ -16,3 +16,25 @@ python3 -m unittest discover -s maintenance -p "test_*.py"
 - `test_link_audit.py` tests the audit's routing, waiting and verdict rules without touching the network.
 - `simulate_maintenance.py` copies the repository into isolated temporary directories and proves that a valid synthetic addition passes while invalid vocabulary, alias collisions, impossible dates, stale public distributions, and unresolved release governance are caught. It never adds the synthetic record to the real catalogue.
 Reports are written to `.maintenance-output/` and are ignored by Git. CI uploads them as workflow artifacts. A passing automated report is necessary but not sufficient for publication: primary-source appraisal, rendered review, and explicit human approval remain mandatory.
+
+## Checking the interactive reader
+
+Run the standard build and Python checks from the repository root. The HTML generator assembles `index_reader.html`, `index_reader.css`, `index_reader.js` and the checked associations in `reader_links.json`. Both generated HTML files must match. Search and filters run entirely in the browser.
+
+```bash
+python3 build.py
+python3 validate_catalog.py
+python3 -m unittest discover -s maintenance -p 'test_*.py'
+```
+
+With Playwright installed for Node and the corresponding browser binaries, run the browser checks from the same directory. To use a non-default installation, set `PLAYWRIGHT_ROOT` to the path of the Playwright module.
+
+```bash
+node maintenance/check_reader.cjs chromium
+node maintenance/check_reader.cjs firefox
+node maintenance/check_reader.cjs webkit
+```
+
+The test opens the local HTML by default. To test a server serving the same files locally, set `READER_URL` to its loopback URL. External requests are blocked by the test. The browser suite compares names, IDs, every filter pair, shortcuts and expanded records to the data. It also checks keyboard controls, direct links, retired IDs, phone layouts and sticky table alignment. Check the companion sites and source URLs separately.
+
+When updating the catalogue, review any alert or note whose source, verification date or access has changed. Keep `alerts` for dated access problems, `source_notes` for individual links and `notes` for dated editorial clarifications. No annotation changes a canonical record. Use only a documented replacement in `deprecated_ids.json`. Check each benchmark's shared source against both the local record and its project in the published [benchmark directory](https://michalie.github.io/life-science-benchmarks/index.json).
