@@ -2,8 +2,10 @@
 
 All notable public changes to this resource are documented here.
 
-## Unreleased
+## 2.5.3 — 2026-12-20
 
+- Corrected access for Science Sandboxes to **Platform / API**. The Broad Institute identifies both benchmarks and cites the original paper on its project site. The old repository and licence links returned 404. The ID, aliases, category, autonomy and original verification date remain unchanged. See the [access review](evidence/2026-12-20-access-review.md).
+- Updated the reader with precise name and alias matching, task examples, direct links, retired IDs, benchmark comparisons and dated source notices. The A5 filter separates A5 alone from ranges ending in A5. The [19 December review](evidence/2026-12-19-reader-preview.md) describes the earlier interface candidate.
 - Added plain-text AI reading guide (`llms.txt`, synced to `docs/llms.txt` by `build.py` and linked from `README.md`, `docs/index.html`, and `docs/sitemap.xml`), a querying section in `README.md` (plus `source-available` in `## Taxonomy`), and read-only query signposts in `AGENTS.md`, `CLAUDE.md`, and `MAINTENANCE.md`. No catalog records, labels, or verification dates changed.
 - Cleaned stale preview wording in `resource_metadata.json` (`evidence_statement`) and the rendered page banner (`Release 2.5.2 (evidence reviewed 2026-12-04).`), and guarded `evidence_statement` against preview wording in `validate_catalog.py --release`. No catalog records, labels, verification dates, or `metadata.jsonld` changed.
 
