@@ -79,6 +79,12 @@
     return false;
   }
 
+  const taskSearch = createTaskSearch({
+    records:rows, displayName:r=>r.name,
+    fields:r=>({input:r.inputs, output:r.outputs, topic:r.domain, use:r.notes,
+      identity:[r.name,...(r.aliases || []),categories[r.category]].join(' ')})
+  });
+
   function search() {
     const query = fold(q.value);
     const titles = shortTitles.get(query) || new Set();
@@ -89,19 +95,21 @@
     const missing = query.startsWith('asa-') && !current.has(query) && !removed;
     if (removed || (missing && state.record)) return {matches:[], exact, removed, missing};
     const words = query.split(' ').filter(Boolean);
+    const scores = taskSearch.begin(query, !exact.size && !missing);
     const matches = [], mentions = [], hidden = [], excluded = [];
     for (const row of rows) {
       if (exact.has(row.id)) {
         (passes(row) ? matches : hidden).push(row);
       } else if (!current.has(query) && !titles.has(row.id)) {
         const text = keywordIndex.get(row.id);
-        const found = exact.size ? nameMention(text, query) : words.every(word => text.includes(word));
+        const found = scores ? scores.has(row.id) : exact.size ? nameMention(text, query) : words.every(word => text.includes(word));
         if (!found) continue;
         if (passes(row)) (exact.size ? mentions : matches).push(row);
         else if (query && !exact.size) excluded.push(row);
       }
     }
-    matches.sort(compare);
+    matches.sort(scores && !state.order ?
+      (a,b) => scores.get(b.id) - scores.get(a.id) || compare(a,b) : compare);
     if (state.keywords && mentions.length) matches.push(...mentions.sort(compare));
     return {matches, exact, short, alternatives, hidden, mentions, excluded,
       missing:missing && !matches.length && !excluded.length};
@@ -243,7 +251,7 @@
           excluded.length + ' records match your search';
         lines.push(label + ' outside the selected filters. ' + action('unfilter','Show without filters'));
       } else if (fold(q.value)) {
-        lines.push('No records match. Try a different name or keyword.');
+        lines.push('No records match. Try fewer words or a broader term.');
       } else {
         lines.push('No records match this combination. ' + action('unfilter','Clear filters'));
       }
@@ -386,6 +394,9 @@
     $('count').textContent = elements.length + ' of ' + rows.length + ' records';
     syncControls();
     explain(result);
+    if (result.removed || result.missing) taskSearch.begin('',false);
+    taskSearch.describe(result.matches.length, !result.exact.size && !result.removed &&
+      !result.missing && !result.excluded?.length);
   }
 
   function dropRecordLink() {
