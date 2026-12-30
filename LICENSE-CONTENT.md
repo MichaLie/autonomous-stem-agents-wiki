@@ -6,4 +6,6 @@ Suggested attribution: **Autonomous Science Agents — Researcher Index, Michael
 
 This licence applies only to material for which the publisher has authority to grant reuse rights. It does not relicense third-party papers, software, datasets, hosted services, quotations, or other linked resources. Institutional and community names, logos, and trademarks—including IMG CAS and ELIXIR marks—are excluded and remain subject to their owners' rules. Affiliation or dedication does not imply endorsement.
 
+The adapted search vocabulary (`search_terms.json` and the corresponding vocabulary block embedded in generated HTML readers) adapts selected terms from Research Tool Navigator and the [EDAM](https://edamontology.org/) and EDAM Bioimaging contributors and remains separately licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) with attribution to those contributors.
+
 Maintenance and build software are separately licensed under the MIT License in `LICENSE-CODE`.

@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-30",
+  "scope": "Live audit of all new and touched-record URLs (45 additions, 44 retained updates, plus asa-icloudbiofoundry) merged with 2026-12-20 snapshot for untouched baseline URLs",
+  "total_unique_urls": 2401,
+  "total_occurrences": 4022,
+  "new_unique_urls_added": 270,
+  "stale_unique_urls_removed": 18,
+  "live_checked_unique_urls_2026_12_30": 362,
+  "fresh_unique_url_outcomes": {
+    "restricted": 2,
+    "reachable": 358,
+    "http_error": 1,
+    "network_error": 1
+  },
+  "total_unique_url_outcomes": {
+    "reachable": 2370,
+    "restricted": 29,
+    "http_error": 1,
+    "network_error": 1
+  },
+  "total_occurrence_outcomes": {
+    "reachable": 3964,
+    "restricted": 54,
+    "network_error": 2,
+    "http_error": 2
+  },
+  "fresh_non_reachable": [
+    {
+      "url": "https://api.github.com/repos/Oxelra-AI/End-to-end-autonomous-scientific-discovery-on-a-real-optical-platform",
+      "outcome": "restricted",
+      "http_status": 403,
+      "error": "HTTPError",
+      "checked_via": "",
+      "note": ""
+    },
+    {
+      "url": "https://api.github.com/repos/Oxelra-AI/Qiushi-Engine-Kissing-Number-Research/contents/LICENSE",
+      "outcome": "restricted",
+      "http_status": 403,
+      "error": "HTTPError",
+      "checked_via": "",
+      "note": ""
+    },
+    {
+      "url": "https://bolzano.app/",
+      "outcome": "http_error",
+      "http_status": 502,
+      "error": "HTTP 502; second pass: HTTP 502",
+      "checked_via": "",
+      "note": ""
+    },
+    {
+      "url": "https://icloudbiofoundry.illinois.edu",
+      "outcome": "network_error",
+      "http_status": "",
+      "error": "attempt 1: URLError; attempt 2: URLError; second pass: attempt 1: URLError; attempt 2: URLError",
+      "checked_via": "",
+      "note": ""
+    }
+  ]
+}

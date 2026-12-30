@@ -3,16 +3,16 @@
   "profile": "autonomous-agents",
   "title": "Autonomous Science Agents - Researcher Index",
   "description": "A curated, filterable catalog of autonomous and agentic scientific systems, self-driving laboratories, and evaluation benchmarks across STEM.",
-  "resource_version": "2.5.3",
+  "resource_version": "2.6.0",
   "issued": "2026-06-16",
-  "modified": "2026-12-20",
-  "evidence_review_date": "2026-12-04",
+  "modified": "2026-12-30",
+  "evidence_review_date": "2026-12-30",
   "data_file": "agents_final.json",
   "schema_file": "schema.json",
   "repository": "https://github.com/MichaLie/autonomous-stem-agents-wiki",
-  "baseline_commit": "216a39ab24a9efedf9d081ef5c14127e9a91ef37",
-  "baseline_commit_url": "https://github.com/MichaLie/autonomous-stem-agents-wiki/commit/216a39ab24a9efedf9d081ef5c14127e9a91ef37",
-  "release_ref": "https://github.com/MichaLie/autonomous-stem-agents-wiki/releases/tag/v2.5.3",
+  "baseline_commit": "9a7c3c393f9c6a5c75acf66731b1350e2fbb67d6",
+  "baseline_commit_url": "https://github.com/MichaLie/autonomous-stem-agents-wiki/commit/9a7c3c393f9c6a5c75acf66731b1350e2fbb67d6",
+  "release_ref": "https://github.com/MichaLie/autonomous-stem-agents-wiki/releases/tag/v2.6.0",
   "legacy_snapshot_commit": "33af6dee17ab454a749d8e2b2e67e03bd21b5e41",
   "legacy_snapshot_date": "2026-06-16",
   "baseline_data_date": "2026-06-20",
@@ -51,5 +51,5 @@
     "STEM",
     "ELIXIR"
   ],
-  "evidence_statement": "Release 2.5.3. The last catalogue-wide review was on 4 December 2026. Of 697 records, 87 carry that date. On 20 December the access label and links for Science Sandboxes were corrected. The original evidence dates remain visible on individual records."
+  "evidence_statement": "Release 2.6.0. The latest catalogue review was on 30 December 2026. Of 741 records, 62 carry that verification date (45 newly added and 17 fully re-verified retained records), 27 retained records received targeted publication, revision, or redirect updates while keeping their earlier verification dates, and 1 exact duplicate was retired with a stable-ID tombstone. The original evidence dates remain visible on individual records."
 }

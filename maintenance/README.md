@@ -19,7 +19,7 @@ Reports are written to `.maintenance-output/` and are ignored by Git. CI uploads
 
 ## Checking the interactive reader
 
-Run the standard build and Python checks from the repository root. The HTML generator assembles `index_reader.html`, `index_reader.css`, `index_reader.js` and the checked associations in `reader_links.json`. Both generated HTML files must match. Search and filters run entirely in the browser.
+Run the standard build and Python checks from the repository root. The HTML generator assembles `index_reader.html`, `index_reader.css`, `index_reader.js`, `task_search.js`, `search_terms.json` and the checked associations in `reader_links.json`. Both generated HTML files must match. Search and filters run entirely in the browser.
 
 ```bash
 python3 build.py
@@ -38,3 +38,5 @@ node maintenance/check_reader.cjs webkit
 The test opens the local HTML by default. To test a server serving the same files locally, set `READER_URL` to its loopback URL. External requests are blocked by the test. The browser suite compares names, IDs, every filter pair, shortcuts and expanded records to the data. It also checks keyboard controls, direct links, retired IDs, phone layouts and sticky table alignment. Check the companion sites and source URLs separately.
 
 When updating the catalogue, review any alert or note whose source, verification date or access has changed. Keep `alerts` for dated access problems, `source_notes` for individual links and `notes` for dated editorial clarifications. No annotation changes a canonical record. Use only a documented replacement in `deprecated_ids.json`. Check each benchmark's shared source against both the local record and its project in the published [benchmark directory](https://michalie.github.io/life-science-benchmarks/index.json).
+
+See [monthly reader search checks](../MAINTENANCE.md#monthly-reader-search-checks) for the offline task and update tests.
